@@ -5,6 +5,7 @@ jobs:
     steps:
       - run: sleep 20
   deploy:
+    needs: build
     runs-on: ubuntu-latest
     steps:
       - run: echo "deploy"
